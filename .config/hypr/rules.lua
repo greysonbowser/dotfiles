@@ -38,6 +38,16 @@ hl.window_rule({
     move  = "1918 1198",
 })
 
+-- Scratchpad: Mousepad lives in special:scratch (SUPER+S)
+hl.window_rule({
+    name      = "scratchpad",
+    match     = { class = "^org\\.xfce\\.mousepad$" },
+    workspace = "special:scratch silent",
+    float     = true,
+    size      = "60% 60%",
+    center    = true,
+})
+
 hl.layer_rule({
     match = { namespace = "vicinae" },
     name  = "vicinae-blur",

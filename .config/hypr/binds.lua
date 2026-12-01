@@ -45,6 +45,10 @@ case "$s" in
     *) hyprctl hyprsunset identity;         echo 0 > "$f" ;;
 esac']]))
 
+-- Scratchpad (Mousepad in special workspace)
+hl.bind(mainMod .. " + S",         hl.dsp.workspace.toggle_special("scratch"))
+hl.bind(mainMod .. " + SHIFT + S", hl.dsp.window.move({ workspace = "special:scratch" }))
+
 hl.bind(mainMod .. " + left",  hl.dsp.focus({ direction = "l" }))
 hl.bind(mainMod .. " + right", hl.dsp.focus({ direction = "r" }))
 hl.bind(mainMod .. " + up",    hl.dsp.focus({ direction = "u" }))
